@@ -180,7 +180,7 @@ alloy-transport-http = { git = "https://github.com/alloy-rs/alloy", rev = "8808d
 alloy-transport-ipc = { git = "https://github.com/alloy-rs/alloy", rev = "8808d21", default-features = false }
 alloy-transport-ws = { git = "https://github.com/alloy-rs/alloy", rev = "8808d21", default-features = false }
 alloy-primitives = { version = "0.7.1", features = ["getrandom"] }
-alloy-dyn-abi = "0.7.1"
+alloy-dyn-abi = "0.7.7"
 alloy-json-abi = "0.7.1"
 alloy-sol-types = "0.7.1"
 syn-solidity = "0.7.1"
