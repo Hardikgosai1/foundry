@@ -33,7 +33,7 @@ foundry-config.workspace = true
 foundry-evm.workspace = true
 
 # evm support
-bytes = "1.4.0"
+bytes = "1.11.1"
 k256.workspace = true
 ethers = { workspace = true, features = ["rustls", "ws", "ipc", "optimism"] }
 revm = { workspace = true, features = [
@@ -84,7 +84,7 @@ thiserror = "1"
 yansi.workspace = true
 tempfile.workspace = true
 itertools.workspace = true
-rand = "0.8"
+rand = "0.9"
 eyre.workspace = true
 
 # cli
